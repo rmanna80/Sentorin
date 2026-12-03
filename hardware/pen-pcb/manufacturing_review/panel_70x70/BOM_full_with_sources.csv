@@ -1,0 +1,7 @@
+Comment,Designator,Qty per panel,Footprint,LCSC Part #,Manufacturer,Manufacturer part number,Notes
+47uF 6.3V X5R 20%,"C1_0,C1_1,C1_2,C1_3,C2_0,C2_1,C2_2,C2_3",8,C_0805_2012Metric,C77072,Murata,GRM21BR60J476ME15L,LCSC C77072. One distributor (TTI) lists end of life: check stock at order time.
+100nF 16V X7R 10%,"C3_0,C3_1,C3_2,C3_3",4,C_0402_1005Metric,C1525,Samsung Electro-Mechanics,CL05B104KO5NNNC,"LCSC C1525, JLCPCB basic part."
+10uH 80mA 0603,"L1_0,L1_1,L1_2,L1_3",4,L_0603_1608Metric,C87216,Taiyo Yuden,LBMF1608T100K,LCSC C87216. 80 mA rated.
+15nH 5% 0402,"L2_0,L2_1,L2_2,L2_3",4,L_0402_1005Metric,C86059,Murata,LQG15HS15NJ02D,LCSC C86059. Replaces obsolete Taiyo Yuden HK100515NJ-T.
+AO3401A P-MOSFET,"Q1_0,Q1_1,Q1_2,Q1_3",4,SOT-23,C15127,Alpha & Omega Semiconductor,AO3401A,LCSC C15127. Polarised: confirm orientation in JLCPCB's placement preview (pin 1 = gate).
+BC832 V1 BLE module,"U1_0,U1_1,U1_2,U1_3",4,BC832_V1_pen,,Fanstel,BC832 (hardware V1),"No LCSC number on purpose: consigned or sourced by JLCPCB. Not EV-BC832 (C17479822, the evaluation board). Fanstel lists BC832-p for new designs: confirm pads and revision before buying."

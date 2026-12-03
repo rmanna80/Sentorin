@@ -1,4 +1,7 @@
-# Assembly files for review — do not manufacture from these
+# Single-board assembly files (reference only)
+
+Superseded for ordering by `../panel_70x70/`: JLCPCB assembles the 70 x 70 mm panel, not single boards.
+
 
 Revision 0.3 candidate, single board 11.35 x 8.9 mm. Prepared so JLCPCB can review assembly feasibility.
 

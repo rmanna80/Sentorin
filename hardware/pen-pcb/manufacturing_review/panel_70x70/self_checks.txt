@@ -1,0 +1,6 @@
+PASS  Outline read from Gerber: 70.00 x 70.00 mm
+PASS  PTH holes {0.3: 32} (expected {0.3: 32})
+PASS  NPTH holes {0.6: 40, 2.0: 3} (expected {0.6: 40, 2.0: 3})
+PASS  4 boards, 28 placed parts (7 per board)
+PASS  Every CPL point falls on its footprint (0 misses)
+PASS  Fiducials: 3 top, 3 bottom

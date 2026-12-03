@@ -1,0 +1,313 @@
+** Drc report for panel/sentorin_pen_panel.kicad_pcb **
+** Created on 2026-12-03 11:18:14 **
+
+** Found 101 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 60.4500 mm): Footprint KiKit_MB_5_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(160.0000 mm, 51.6500 mm): Footprint J1_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 62.4500 mm): Footprint KiKit_MB_5_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 51.5500 mm): Footprint KiKit_MB_4_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 51.5500 mm): Footprint KiKit_MB_3_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.1500 mm, 49.5500 mm): Footprint U1_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(160.0000 mm, 58.3500 mm): Footprint J2_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 59.4500 mm): Footprint KiKit_MB_6_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 47.5500 mm): Footprint KiKit_MB_3_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 51.5500 mm): Footprint KiKit_MB_2_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 61.4500 mm): Footprint KiKit_MB_7_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 50.5500 mm): Footprint KiKit_MB_1_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 60.4500 mm): Footprint KiKit_MB_7_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 59.4500 mm): Footprint KiKit_MB_5_4
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.6500 mm, 51.6500 mm): Footprint J1_0
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(173.5000 mm, 23.8500 mm): Footprint KiKit_FID_T_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 60.4500 mm): Footprint KiKit_MB_8_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 50.5500 mm): Footprint KiKit_MB_4_4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 61.4500 mm): Footprint KiKit_MB_5_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8000 mm, 49.5500 mm): Footprint U1_0
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 58.4500 mm): Footprint KiKit_MB_7_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 48.5500 mm): Footprint KiKit_MB_1_4
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.6500 mm, 62.5500 mm): Footprint J1_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 58.4500 mm): Footprint KiKit_MB_8_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 58.4500 mm): Footprint KiKit_MB_5_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 49.5500 mm): Footprint KiKit_MB_3_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 48.5500 mm): Footprint KiKit_MB_2_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(118.5000 mm, 22.5000 mm): Footprint KiKit_TO_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.6500 mm, 58.3500 mm): Footprint J2_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(118.5000 mm, 87.5000 mm): Footprint KiKit_TO_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 49.5500 mm): Footprint KiKit_MB_1_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 48.5500 mm): Footprint KiKit_MB_3_4
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8000 mm, 60.4500 mm): Footprint U1_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(160.0000 mm, 47.4500 mm): Footprint J2_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 58.4500 mm): Footprint KiKit_MB_6_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 60.4500 mm): Footprint KiKit_MB_6_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 48.5500 mm): Footprint KiKit_MB_4_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 61.4500 mm): Footprint KiKit_MB_8_4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 47.5500 mm): Footprint KiKit_MB_4_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.6500 mm, 47.4500 mm): Footprint J2_0
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(178.5000 mm, 22.5000 mm): Footprint KiKit_TO_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 49.5500 mm): Footprint KiKit_MB_2_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.1500 mm, 60.4500 mm): Footprint U1_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 49.5500 mm): Footprint KiKit_MB_4_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 51.5500 mm): Footprint KiKit_MB_1_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(135.8500 mm, 47.5500 mm): Footprint KiKit_MB_1_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5000 mm, 86.1500 mm): Footprint KiKit_FID_T_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 59.4500 mm): Footprint KiKit_MB_8_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 47.5500 mm): Footprint KiKit_MB_2_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 62.4500 mm): Footprint KiKit_MB_7_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 61.4500 mm): Footprint KiKit_MB_6_4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 62.4500 mm): Footprint KiKit_MB_6_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 50.5500 mm): Footprint KiKit_MB_3_2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.1500 mm, 62.4500 mm): Footprint KiKit_MB_8_5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.2000 mm, 59.4500 mm): Footprint KiKit_MB_7_4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.8000 mm, 50.5500 mm): Footprint KiKit_MB_2_4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5000 mm, 23.8500 mm): Footprint KiKit_FID_T_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(160.0000 mm, 62.5500 mm): Footprint J1_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(145.9000 mm, 48.5000 mm): Footprint C2_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(159.2500 mm, 48.5000 mm): Footprint C2_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(159.5500 mm, 46.3500 mm): Footprint TP5_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(144.0000 mm, 46.2500 mm): Footprint TP4_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8500 mm, 48.0000 mm): Footprint C3_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(158.4500 mm, 51.9500 mm): Footprint Q1_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.2000 mm, 62.6500 mm): Footprint TP2_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(157.2500 mm, 48.5000 mm): Footprint C1_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(159.2500 mm, 59.4000 mm): Footprint C2_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(141.6000 mm, 52.9500 mm): Footprint TP1_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(145.9000 mm, 59.4000 mm): Footprint C2_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.2000 mm, 51.7500 mm): Footprint TP2_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(145.1000 mm, 51.9500 mm): Footprint Q1_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.9500 mm, 63.8500 mm): Footprint TP1_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(155.3500 mm, 48.5500 mm): Footprint L2_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(157.2500 mm, 59.4000 mm): Footprint C1_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.2000 mm, 58.9000 mm): Footprint C3_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.2000 mm, 57.2500 mm): Footprint TP5_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(158.4500 mm, 62.8500 mm): Footprint Q1_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(155.3500 mm, 59.4500 mm): Footprint L2_3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(173.5000 mm, 23.8500 mm): Footprint KiKit_FID_B_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(141.6000 mm, 63.8500 mm): Footprint TP1_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8500 mm, 62.6500 mm): Footprint TP2_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(146.2000 mm, 46.3500 mm): Footprint TP5_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(143.9000 mm, 48.5000 mm): Footprint C1_0
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5000 mm, 23.8500 mm): Footprint KiKit_FID_B_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(142.0000 mm, 61.9500 mm): Footprint L1_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.2000 mm, 48.0000 mm): Footprint C3_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(155.3500 mm, 61.9500 mm): Footprint L1_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(157.3500 mm, 57.1500 mm): Footprint TP4_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(145.1000 mm, 62.8500 mm): Footprint Q1_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(159.5500 mm, 57.2500 mm): Footprint TP5_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8500 mm, 51.7500 mm): Footprint TP2_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(140.8500 mm, 58.9000 mm): Footprint C3_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(155.3500 mm, 51.0500 mm): Footprint L1_1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5000 mm, 86.1500 mm): Footprint KiKit_FID_B_3
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(144.0000 mm, 57.1500 mm): Footprint TP4_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(157.3500 mm, 46.2500 mm): Footprint TP4_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(154.9500 mm, 52.9500 mm): Footprint TP1_1
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(142.0000 mm, 59.4500 mm): Footprint L2_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(142.0000 mm, 48.5500 mm): Footprint L2_0
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(143.9000 mm, 59.4000 mm): Footprint C1_2
+[lib_footprint_issues]: The current configuration does not include the library 'smartpen'.
+    Local override; Severity: warning
+    @(142.0000 mm, 51.0500 mm): Footprint L1_0
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

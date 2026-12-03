@@ -103,6 +103,10 @@ JLCPCB's outline tolerance is +/-0.2 mm. **The 9.50 mm bore is now required.**
 8. **NFC tag** in the plastic cap selected and read-tested with several phones.
 9. Remaining BOM lines marked "from memory" confirmed.
 
+## Assembly panel
+
+`panel/` holds the 70 x 70 mm JLCPCB panel (4 boards); the upload package and its checks are in `manufacturing_review/panel_70x70/`. Rebuild with `python3 generator/build_panel.py`.
+
 ## Regenerating
 
 `generator/build_pcb.py` then `generator/build_sch.py` (KiCad 7 Python). Both read one netlist.
