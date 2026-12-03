@@ -29,15 +29,19 @@ PARTS = [
      "LCSC C77072. One distributor (TTI) lists end of life: check stock at order time."),
     ("100nF 16V X7R 10%", ["C3"], "C_0402_1005Metric", "C1525", "Samsung Electro-Mechanics", "CL05B104KO5NNNC",
      "LCSC C1525, JLCPCB basic part."),
-    ("10uH 80mA 0603", ["L1"], "L_0603_1608Metric", "C87216", "Taiyo Yuden", "LBMF1608T100K",
-     "LCSC C87216. 80 mA rated."),
+    ("10uH 80mA 0603", ["L1"], "L_0603_1608Metric", "C87216", "Taiyo Yuden", "LBMF1608T100K (new number LSQBB160808T100K)",
+     "LCSC C87216. 10 uH +/-10 %, 80 mA, 360 mOhm. No substitution: same part as designed. Taiyo Yuden renumbered it "
+     "LSQBB160808T100K; the old number is moving to end of life, use the new one for future orders. Reject any "
+     "JLCPCB-suggested alternative that is not 10 uH or is rated under 50 mA (Nordic minimum)."),
     ("15nH 5% 0402", ["L2"], "L_0402_1005Metric", "C86059", "Murata", "LQG15HS15NJ02D",
      "LCSC C86059. Replaces obsolete Taiyo Yuden HK100515NJ-T."),
     ("AO3401A P-MOSFET", ["Q1"], "SOT-23", "C15127", "Alpha & Omega Semiconductor", "AO3401A",
      "LCSC C15127. Polarised: confirm orientation in JLCPCB's placement preview (pin 1 = gate)."),
     ("BC832 V1 BLE module", ["U1"], "BC832_V1_pen", "", "Fanstel", "BC832 (hardware V1)",
-     "No LCSC number on purpose: consigned or sourced by JLCPCB. Not EV-BC832 (C17479822, the evaluation board). "
-     "Fanstel lists BC832-p for new designs: confirm pads and revision before buying."),
+     "No LCSC number on purpose: supplied by customer. Not EV-BC832 (C17479822, the evaluation board). "
+     "Fanstel lists BC832-p (approtect, same datasheet) for new designs; Mouser stocks both. "
+     "Reflow max 2 cycles, must not be reflowed upside down: assemble bottom side first, U1 last. "
+     "Pin 1 and orientation: see assembly_drawing.pdf."),
 ]
 BY_REF = {r: p for p in PARTS for r in p[1]}
 
@@ -75,8 +79,9 @@ def main():
     board = pcbnew.LoadBoard(str(PANEL_PCB))
 
     # 2. gerbers + separate PTH / NPTH drill files
-    shutil.rmtree(OUT, ignore_errors=True)
     gdir = OUT / "gerber"
+    shutil.rmtree(gdir, ignore_errors=True)          # only generated files; README and drawings in OUT are kept
+    OUT.mkdir(parents=True, exist_ok=True)
     gerberImpl(str(PANEL_PCB), str(gdir), settings={**exportSettingsJlcpcb, "MergeNPTH": False})
     keep = re.compile(r"\.(gtl|gbl|gts|gbs|gtp|gbp|gto|gbo|gm1|drl|gbrjob)$")
     zpath = OUT / "sentorin_pen_panel_gerbers.zip"

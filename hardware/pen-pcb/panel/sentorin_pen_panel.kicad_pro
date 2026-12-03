@@ -278,23 +278,7 @@
     "netclass_patterns": [
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-DCDC_MID"
-      },
-      {
-        "netclass": "Board_0-Default",
         "pattern": "Board_0-VBAT"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-SWDCLK"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-DCC"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-SWDIO"
       },
       {
         "netclass": "Board_0-Default",
@@ -302,11 +286,27 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-DEC4"
+        "pattern": "Board_0-SWDIO"
       },
       {
         "netclass": "Board_0-Default",
         "pattern": "Board_0-VDD"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-DEC4"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-DCC"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-SWDCLK"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-DCDC_MID"
       },
       {
         "netclass": "Board_1-Default",
@@ -314,19 +314,11 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-DCDC_MID"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-VDD"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-SWDIO"
-      },
-      {
-        "netclass": "Board_1-Default",
         "pattern": "Board_1-GND"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-DCDC_MID"
       },
       {
         "netclass": "Board_1-Default",
@@ -341,6 +333,18 @@
         "pattern": "Board_1-DEC4"
       },
       {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-SWDIO"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-VDD"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-DCC"
+      },
+      {
         "netclass": "Board_2-Default",
         "pattern": "Board_2-SWDIO"
       },
@@ -350,11 +354,7 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-DCC"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-SWDCLK"
+        "pattern": "Board_2-VBAT"
       },
       {
         "netclass": "Board_2-Default",
@@ -362,7 +362,7 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-GND"
+        "pattern": "Board_2-SWDCLK"
       },
       {
         "netclass": "Board_2-Default",
@@ -370,27 +370,7 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-VBAT"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-DCC"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-VBAT"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-SWDCLK"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-DEC4"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-VDD"
+        "pattern": "Board_2-GND"
       },
       {
         "netclass": "Board_3-Default",
@@ -398,11 +378,31 @@
       },
       {
         "netclass": "Board_3-Default",
+        "pattern": "Board_3-SWDCLK"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-VDD"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-DCC"
+      },
+      {
+        "netclass": "Board_3-Default",
         "pattern": "Board_3-DCDC_MID"
       },
       {
         "netclass": "Board_3-Default",
+        "pattern": "Board_3-DEC4"
+      },
+      {
+        "netclass": "Board_3-Default",
         "pattern": "Board_3-SWDIO"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-VBAT"
       }
     ]
   },
